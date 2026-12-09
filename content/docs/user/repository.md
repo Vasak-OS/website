@@ -77,6 +77,12 @@ actualiza y se revoca como cualquier otro paquete.
 
 ## Problemas frecuentes
 
+**`error: config file IncludePath could not be read: No such file or directory`**
+
+Un repositorio apunta a una lista de réplicas que no existe y puede dejar Vasak Store vacía.
+Sigue los pasos de [Vasak Store no carga: error IncludePath de pacman](/docs/user/store-repository-error/)
+para desactivarlo y comprobar las actualizaciones de nuevo.
+
 **`error: vasakos: signature from ... is unknown trust`**
 
 El llavero no está poblado. Ejecuta:

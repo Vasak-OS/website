@@ -76,6 +76,12 @@ is updated and revoked like any other package.
 
 ## Common problems
 
+**`error: config file IncludePath could not be read: No such file or directory`**
+
+A repository points to a mirror list that does not exist, which can leave Vasak Store blank.
+Follow [Vasak Store won't load: pacman IncludePath error](/en/docs/user/store-repository-error/)
+to disable it and check for updates again.
+
 **`error: vasakos: signature from ... is unknown trust`**
 
 The keyring is not populated. Run:
