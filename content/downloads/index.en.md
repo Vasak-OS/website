@@ -6,10 +6,30 @@ tags: [downloads, iso, vasakos iso, linux]
 type: downloads
 img: "/img/posts/download.svg"
 date: "2022-03-19"
-lastmod: "2026-10-04"
+lastmod: "2026-12-10"
 ---
 
 > **This is a Beta release.** It installs and works, with complete features, but there are still bugs to polish and there may be changes between builds. Before replacing your main system, check the [project status](/en/state/).
+
+## System Requirements
+
+VasakOS is an **x86_64** (64-bit) distribution based on Arch Linux, with a Wayland desktop.
+There is no 32-bit or ARM build.
+
+| | Minimum | Recommended |
+|---|---|---|
+| Processor | Dual-core x86_64 | Quad-core or more |
+| Memory | 4 GB RAM | 8 GB or more |
+| Disk | 20 GB free | 40 GB on an SSD |
+| Graphics | GPU with a KMS driver (Intel, AMD or NVIDIA) | Recent GPU with hardware acceleration |
+| Firmware | UEFI with Secure Boot disabled | UEFI |
+
+- The idle desktop uses around **1 GB of RAM**. With 4 GB the system runs, but a browser and
+  several apps at once get tight; with 8 GB there is room to work.
+- An **SSD** changes the experience completely: boot time and app launches depend heavily on
+  the disk. It works on a mechanical drive, but slowly.
+- The root partition needs **20 GB** at a minimum; leave more for updates and your files.
+- **Secure Boot** must be disabled: VasakOS does not sign its kernel yet.
 
 ## Install Step by Step
 
