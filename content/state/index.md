@@ -3,8 +3,8 @@ Title: "Estado del proyecto"
 seotitle: "Estado de VasakOS: qué funciona hoy y qué falta | VasakOS"
 description: "Estado real de cada componente de VasakOS: escritorio, aplicaciones, servicios e instalador, con su versión publicada y qué falta para considerarlo estable."
 type: state
-date: "2026-08-10"
-lastmod: "2026-08-10"
+date: "2026-12-21"
+lastmod: "2026-12-21"
 tags: [estado, vasakos, beta, desarrollo]
 ---
 
@@ -21,13 +21,14 @@ Esta página se actualiza con cada release. Si algo no está listado, todavía n
 - Usar el escritorio a diario: archivos, terminal, navegador, reproducir audio y ver imágenes.
 - Configurar red, sonido, brillo, fecha y hora, usuarios y apariencia desde Ajustes.
 - Recibir actualizaciones por `pacman` desde el repositorio oficial de VasakOS.
+- Gestionar correo, calendario y contactos con cuentas en línea (Google, Microsoft, iCloud y servidores CalDAV/CardDAV).
+- Volver a un estado anterior del sistema desde el menú de arranque, con instantáneas de btrfs (Limine).
 
 ## Qué todavía no
 
-- **Cuentas en línea**: el demonio existe, pero ninguna aplicación lo usa todavía.
 - **Traducciones**: el sistema está en español; el soporte multiidioma está a medio camino
   y algunas aplicaciones no encuentran sus traducciones cuando están instaladas.
-- **Suite ofimática y multimedia propias**: se usan las aplicaciones de siempre del ecosistema Linux.
+- **Suite ofimática propia** (documentos y planillas): se usan las aplicaciones de siempre del ecosistema Linux.
 - **Soporte de hardware exótico**: al ser Wayland puro, algunas configuraciones de NVIDIA
   con drivers propietarios pueden necesitar ajustes manuales.
 

@@ -3,8 +3,8 @@ Title: "State of the project"
 seotitle: "State of VasakOS: what works, what is missing | VasakOS"
 description: "The real state of every VasakOS component, with its published version and what is still missing before it counts as stable."
 type: state
-date: "2026-08-10"
-lastmod: "2026-08-10"
+date: "2026-12-21"
+lastmod: "2026-12-21"
 tags: [state, vasakos, beta, development]
 ---
 
@@ -23,13 +23,14 @@ exist yet.
 - Configure network, sound, brightness, date and time, users and appearance from
   Settings.
 - Receive updates through `pacman` from the official VasakOS repository.
+- Manage mail, calendar and contacts with online accounts (Google, Microsoft, iCloud and CalDAV/CardDAV servers).
+- Roll back to an earlier system state from the boot menu, with btrfs snapshots (Limine).
 
 ## What is not there yet
 
-- **Online accounts**: the daemon exists, but no application uses it yet.
 - **Translations**: the system is in Spanish; multilingual support is half finished and
   some applications cannot find their translations when they are installed.
-- **An office and multimedia suite of our own**: the usual applications from the Linux
+- **An office suite of our own** (documents and spreadsheets): the usual applications from the Linux
   ecosystem are used instead.
 - **Support for exotic hardware**: because it is pure Wayland, some NVIDIA setups with
   proprietary drivers may need manual adjustments.

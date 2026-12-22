@@ -42,7 +42,7 @@ Wayland. No hay versión de 32 bits ni para ARM.
    sirven `dd`, [balenaEtcher](https://etcher.balena.io/) o Rufus.
 
    ```bash
-   sudo dd if=vasakos-2026.10.04-x86_64.iso of=/dev/sdX bs=4M status=progress oflag=sync
+   sudo dd if=vasakos-2026.12.21-x86_64.iso of=/dev/sdX bs=4M status=progress oflag=sync
    ```
 
    Reemplazá `/dev/sdX` por tu pendrive — `lsblk` te dice cuál es. **Escribir en el disco
