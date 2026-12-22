@@ -21,7 +21,7 @@ lastmod: "2026-10-04"
    [balenaEtcher](https://etcher.balena.io/) or Rufus also work.
 
    ```bash
-   sudo dd if=vasakos-2026.10.04-x86_64.iso of=/dev/sdX bs=4M status=progress oflag=sync
+   sudo dd if=vasakos-2026.12.21-x86_64.iso of=/dev/sdX bs=4M status=progress oflag=sync
    ```
 
    Replace `/dev/sdX` with your USB stick — `lsblk` tells you which one. **Writing to the
