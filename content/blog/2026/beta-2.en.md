@@ -66,7 +66,7 @@ All system windows use less memory, the ones that live hidden free their process
 
 ## Where do I get it?
 
-In the [downloads area](/downloads). The full detail, change by change and app by app, is in the [official changelog](/changelogs/20261221/).
+In the [downloads area](/en/downloads). The full detail, change by change and app by app, is in the [official changelog](/en/changelogs/20261221/).
 
 ## Where do I report bugs?
 
